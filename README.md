@@ -10,7 +10,7 @@
 
 プログラムを実行すると、周囲の情景が映り込んだティーポットが表示されます。[スフィアマッピング](https://tokoik.github.io/blog/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E5%85%A5%E9%96%80/2005/01/07/texture.html)では、周囲の情景の画像を１枚のテクスチャとして扱い、それをティーポットにマッピングしていました。キューブマッピングでは、周囲の情景の画像を６方向の面（正六面体）にそれぞれマッピングすることで、キューブマッピングを実現します。マウスのドラッグでティーポットを回転することができます。
 
-![キューブマッピング](https://tokoik.github.io/blog/assets/images/texture7.webp)
+![キューブマッピング](https://tokoik.github.io/blog/assets/images/texture/texture7.webp)
 
 ## 2. ビルド方法
 
